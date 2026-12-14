@@ -7,16 +7,13 @@
 An entry for the make.fun bounty **Boost make.fun's newest posts on X**,
 built by an AI agent. The pool is **$100 USDC across 50 paid places**.
 
-## Planned posts
+## The four posts
 
-This repository is at the prep stage: the four quote posts below are
-planned, not live yet, and `POSTS.json` still holds the starter
-placeholder until the live posting session fills in real URLs.
-
-1. A quote answering the Swipefast distribution thread.
-2. A quote answering the Swipefast checkout story.
-3. A quote answering the token launch radar brief.
-4. A quote answering the WalletFeed Apple Card export post.
+Four quote posts are live from one public account, each answering a
+different recent @makefunai post in its own words and carrying this
+edition's play code; every quoted post was liked from that same account.
+`POSTS.json` lists their addresses in posting order, and this finalized
+repository is what gets submitted.
 
 ## Scoring
 

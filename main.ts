@@ -1,6 +1,6 @@
 // Boost X — edition boost-x-daily-20261213-2000
-// Prep run-log: repo prepared ahead of the live posting session;
-// POSTS.json is still the starter placeholder at this stage.
+// Finalized after the live posting session: POSTS.json now carries
+// the four real quote-post addresses for this edition.
 import { copyFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 
